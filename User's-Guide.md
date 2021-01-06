@@ -36,6 +36,6 @@ Now, once you've found the run command, navigate with the `cd` command to the di
 presspy run <program>
 ```
 
-This command should run the program. If you encounter any errors, feel free to [open an issue on Github](https://github.com/BD103/PressPy/issues).
+This command should run the program. If you are having trouble using this package, you can [ask a question on the Discussions page](https://github.com/BD103/PressPy/discussions). Or, if the package is not functioning properly, you can [also open up an issue](https://github.com/BD103/PressPy/issues).
 Thanks for using!
 ~BD103
